@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Absensi Siswa</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="Navbar.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <div class="logo-box">
+            <img src="img/logo.png" class="logo">
+            <span class="logo-text">AbsenKu</span>
+        </div>
+
+        <ul class="menu-list">
+            <li>
+                <a href="#" class="active">
+                    <i class='bx bx-home-alt'></i>
+                    <span class="link-text">Dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class='bx bx-fingerprint'></i>
+                    <span class="link-text">Absensi</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class='bx bx-file'></i>
+                    <span class="link-text">Laporan</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class='bx bx-group'></i>
+                    <span class="link-text">Siswa</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class='bx bx-cog'></i>
+                    <span class="link-text">Pengaturan</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="profile-section">
+            <div class="profile-icon">A</div>
+            <span class="profile-text">Admin</span>
+        </div>
+
+        <div class="toggle-btn">
+            <i class='bx bx-chevron-left'></i>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Dashboard</h1>
+            <p>Selamat datang di absensi Siswa/Siswi</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card blue">
+                <div class="stat-info">
+                    <h3>Total Siswa/Siswi</h3>
+                    <p>25</p>
+                </div>
+                <div class="stat-icon">
+                    <i class='bx bx-group'></i>
+                </div>
+            </div>
+
+            <div class="stat-card green">
+                <div class="stat-info">
+                    <h3>Hadir Hari Ini</h3>
+                    <p>25</p>
+                </div>
+                <div class="stat-icon">
+                    <i class='bx bx-check-circle'></i>
+                </div>
+            </div>
+
+            <div class="stat-card purple">
+                <div class="stat-info">
+                    <h3>Dispen</h3>
+                    <p>25</p>
+                </div>
+                <div class="stat-icon">
+                    <i class='bx bx-clipboard'></i>
+                </div>
+            </div>
+
+            <div class="stat-card red">
+                <div class="stat-info">
+                    <h3>Alpha</h3>
+                    <p>25</p>
+                </div>
+                <div class="stat-icon">
+                    <i class='bx bx-error-circle'></i>
+                </div>
+            </div>
+
+            <div class="stat-card orange">
+                <div class="stat-info">
+                    <h3>Sakit</h3>
+                    <p>25</p>
+                </div>
+                <div class="stat-icon">
+                    <i class='bx bx-first-aid'></i>
+                </div>
+            </div>
+
+            <div class="stat-card cyan">
+                <div class="stat-info">
+                    <h3>Izin</h3>
+                    <p>25</p>
+                </div>
+                <div class="stat-icon">
+                    <i class='bx bx-envelope'></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <div class="table-header">
+                <h2>Data Table Absensi</h2>
+                <div class="table-actions">
+                    <select>
+                        <option>Hari Ini</option>
+                        <option>Minggu Ini</option>
+                        <option>Bulan Ini</option>
+                    </select>
+                    <button>
+                        <i class='bx bx-download'></i>
+                        Export File
+                    </button>
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Nis</th>
+                        <th>Rayon</th>
+                        <th>Tanggal</th>
+                        <th>Absensi</th>
+                        <th>Keterangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="6" style="text-align: center; padding: 40px; color: #999;">
+                            Tidak ada data absensi
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="Navbar.js"></script>
+</body>
+</html>
